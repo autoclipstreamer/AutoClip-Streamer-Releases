@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
-  "notes": "AutoClip Streamer v1.4.0: Nuevo sistema de diseño Studio NLE Precision Dark UI (Obsidian + Hardware Emerald + Electric Cyan), blindaje de seguridad local (MachineGuid hardware binding, aislamiento LAN + token efímero en QR Sync), Progressive Disclosure en Paso 1, accesibilidad teclado WCAG AA y activación de licencia en 1 clic vía autoclip://.",
+  "version": "1.6.0",
+  "notes": "AutoClip Streamer v1.6.0: Fuente única de verdad en viral_policy.py, encuadre inteligente 9:16 por defecto (fill_crop y split_cam con cero blur y audio puro sin música artificial), corrector fonético Whisper unificado, intro-skip en vídeos largos (>15 min), ranking por retención 0s/3s, puntuación editorial 0-10, hooks anti-spoiler, modal PRO bilingüe y build portable verificado por SHA-256.",
   "download_url": "https://github.com/autoclipstreamer/AutoClip-Streamer-Releases/releases/latest/download/AutoClip_Streamer_Portable.zip",
-  "release_date": "2026-10-17",
+  "release_date": "2026-12-13",
   "min_python_version": "3.10"
 }
