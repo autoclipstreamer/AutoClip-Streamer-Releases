@@ -1,6 +1,6 @@
 {
-  "version": "1.7.1",
-  "notes": "AutoClip Streamer v1.7.1: Rerun 24/7 Local (RTMP) con carpetas OBS + playlists de YouTube (caché rotativa ligera), configuración guardada con Stream Key cifrada (Windows DPAPI) y Auto-Pausa inteligente cuando tu canal principal de Twitch entra en directo.",
+  "version": "1.7.2",
+  "notes": "AutoClip Streamer v1.7.2: interfaz de estudio renovada con iconos SVG limpios, barra superior simplificada, guía interactiva de 3 pasos y tooltips en Rerun 24/7 Local (RTMP) para Twitch, YouTube Live, Kick y RTMP personalizado.",
   "download_url": "https://github.com/autoclipstreamer/AutoClip-Streamer-Releases/releases/latest/download/AutoClip_Streamer_Portable.zip",
   "release_date": "2026-12-29",
   "min_python_version": "3.10"
