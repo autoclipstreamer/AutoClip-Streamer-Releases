@@ -1,13 +1,12 @@
 <div align="center">
   <h1>AutoClip Streamer</h1>
-  <h2>Local AI Clip Studio + 24/7 RTMP Rerun Streamer on Your GPU</h2>
-  <h3>Turn Twitch, Kick, YouTube &amp; OBS streams into 9:16 Shorts — AND run a 24/7 rerun channel for $0/mo cloud fees.</h3>
-  <p>Zero cloud uploads · Zero minute caps · Zero $50–$150/mo rerun subscriptions</p>
+  <h2>Automatic Vertical Clips + 24/7 Channel Reruns on Your PC</h2>
+  <h3>Turn your Twitch, Kick, YouTube &amp; OBS streams into vertical Shorts, TikToks &amp; Reels — and keep your channel live 24/7 without paying monthly fees.</h3>
+  <p>No cloud uploads · No minute limits · No $50–$150/mo rerun subscriptions</p>
   <p>
     <a href="https://autoclipstreamer.com/en/">Website</a> ·
-    <a href="https://github.com/autoclipstreamer/AutoClip-Streamer-Releases/releases/latest/download/AutoClip_Streamer_Portable.zip">Download v1.7.1 (207.5 MB)</a> ·
-    <a href="https://autoclipstreamer.com/en/#rerun-247">24/7 Reruns</a> ·
-    <a href="#why-local">vs Opus Clip</a> ·
+    <a href="https://github.com/autoclipstreamer/AutoClip-Streamer-Releases/releases/latest/download/AutoClip_Streamer_Portable.zip">Download v1.7.2 (207.55 MB)</a> ·
+    <a href="https://autoclipstreamer.com/en/twitch-24-7-rerun-free.html">24/7 Reruns Guide</a> ·
     <a href="https://x.com/AutoClipApp">X (@AutoClipApp)</a>
   </p>
   <p><sub><strong>🇬🇧 English</strong> · <a href="README_ES.md">🇪🇸 Español</a></sub></p>
@@ -20,43 +19,38 @@
 
 ---
 
-## 📡 Local 24/7 RTMP Rerun Streamer (AlwaysOn Alternative — $0/mo)
+## Run Your Channel 24/7 for Free (No Monthly Server)
 
-Stream your archived broadcasts around the clock to **Twitch, YouTube Live, or Kick** right from your Windows PC — **without paying $50–$150/mo for cloud rerun servers** and **100% Twitch-ToS-safe** (zero automated Twitch VOD downloading).
+Keep **Twitch, YouTube Live, or Kick** live around the clock using your own saved streams — right from your Windows PC, **without paying $50–$150/mo for cloud rerun services**.
 
-- **OBS Folders + YouTube Playlists:** loop local `.mp4/.mkv/.mov/.webm` folders or paste your own YouTube playlist URL (rolling ~2-video disk cache prefetches next video and prunes old ones automatically).
-- **Smart Pause (PRO):** auto-pauses and resumes your 24/7 rerun whenever your main Twitch channel goes live.
-- **Auto-Skip & Uniform CBR:** skip Starting Soon / BRB intros & outros on the fly, normalize to constant `720p30` or `1080p30` (2s keyframes, BT.709, NVENC/AMF/QSV/x264), and auto-reconnect on network drops.
-- **Windows DPAPI Security:** optional encrypted per-user Stream Key storage (never plaintext, always redacted from logs).
+- **Pick your folder or YouTube playlist:** loop your saved broadcasts automatically.
+- **Just paste your stream key:** your key stays encrypted privately on your own computer.
+- **Pauses automatically when you go live:** stops the rerun the moment your main channel starts streaming, and resumes afterward.
+- **Skips intro and break screens:** jumps straight to the good parts and reconnects automatically if your internet drops.
 
-| Feature | AutoClip Streamer Local (v1.7.1) | Cloud Rerun Services (e.g., AlwaysOn) |
+| Feature | AutoClip Streamer | Cloud Rerun Services |
 | :--- | :--- | :--- |
-| **Monthly Cloud Fee** | **$0/mo** (Free 30m test · €49.90 lifetime) | $50–$150/mo ($600–$1,800/yr) |
-| **Sources** | Local OBS folders + YouTube playlists | Cloud server scraping |
-| **Twitch ToS Safety** | **100% safe (local sources)** | Risk of Twitch IP/VOD blocks |
-| **Smart Pause** | **Yes (main channel live check)** | Higher tiers only |
+| **Monthly Fee** | **$0/mo** (Free 30-min trial · €49.90 one-time) | $50–$150/mo ($600–$1,800/yr) |
+| **Video Sources** | Your saved PC folders + YouTube playlists | External cloud servers |
+| **Auto-Pause When Live** | **Included** | Higher plans only |
 
 ---
 
-## ⚡ AI Vertical Auto-Clipper (Opus Clip Alternative)
+## Automatic Vertical Clips for Shorts, TikTok & Reels
 
-- **100% On-Device GPU Pipeline:** Faster-Whisper transcription + acoustic climax scoring + NVIDIA CUDA/NVENC & AMD AMF encoding. Zero upload wait times, zero API keys.
-- **Smart 9:16 Framing (Zero Blur):** automatic Full-Cam `fill_crop` or `Split-Cam` (facecam top + gameplay bottom) with explicit **Rec. 709 (BT.709)** color accuracy.
-- **OBS Multi-Track Audio:** transcribe only your isolated mic track (Track 2), then remix game + mic cleanly on export.
-- **Instant Wi-Fi QR Phone Transfer:** send full-quality 1080p clips straight to iOS/Android Camera Roll with one QR scan.
+- **Runs on your own PC:** no waiting to upload huge video files and no monthly minute caps.
+- **Clean full-screen framing:** puts your face on top and your game on the bottom — zero blurry side bars.
+- **Automatic subtitles:** removes awkward starting silences and adds crisp, synced captions ready to post.
+- **Cleaner mic audio:** if OBS records your game and mic separately, it listens only to your voice for accurate captions and keeps both mixed in the final clip.
+- **Send to your phone in one scan:** transfer finished full-quality clips straight to your phone with a local Wi-Fi QR code.
 
 ---
 
-## 🚀 Quick Start (Windows 10/11 64-bit)
+## Quick Start (Windows 10/11 64-bit)
 
-```powershell
-# Option 1: Direct portable ZIP (unzip & run, no installer)
-# https://github.com/autoclipstreamer/AutoClip-Streamer-Releases/releases/latest/download/AutoClip_Streamer_Portable.zip
+Download the portable ZIP, unzip it anywhere, and launch the app — no installer needed.
 
-# Option 2: WinGet
-winget install AutoClip.AutoClipStreamer
-```
-
-- **Latest Release:** `v1.7.1` (`207.5 MB`)
-- **SHA-256:** `dc1321fc974a45b756306cc94284a60648fd19893f12a96672885283050ae3b6`
+- **Direct Download:** [AutoClip_Streamer_Portable.zip](https://github.com/autoclipstreamer/AutoClip-Streamer-Releases/releases/latest/download/AutoClip_Streamer_Portable.zip)
+- **Latest Version:** `v1.7.2` (`207.55 MB`)
+- **SHA-256:** `06da708207742967f835866c1fd3676facc03f107380c95153b802b7c1234ec7`
 - **Official Website:** https://autoclipstreamer.com/en/
